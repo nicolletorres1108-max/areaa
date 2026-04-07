@@ -1,0 +1,15 @@
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\Calculodeareas\Calculodeareas\bin\Debug\Calculodeareas.exe.config
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\Calculodeareas\Calculodeareas\bin\Debug\Calculodeareas.exe
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\Calculodeareas\Calculodeareas\bin\Debug\Calculodeareas.pdb
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\Calculodeareas\Calculodeareas\obj\Debug\Calculodeareas.csproj.AssemblyReference.cache
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\Calculodeareas\Calculodeareas\obj\Debug\Calculodeareas.Form1.resources
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\Calculodeareas\Calculodeareas\obj\Debug\Calculodeareas.Properties.Resources.resources
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\Calculodeareas\Calculodeareas\obj\Debug\Calculodeareas.csproj.GenerateResource.cache
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\Calculodeareas\Calculodeareas\obj\Debug\Calculodeareas.csproj.CoreCompileInputs.cache
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\Calculodeareas\Calculodeareas\obj\Debug\Calculodeareas.exe
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\Calculodeareas\Calculodeareas\obj\Debug\Calculodeareas.pdb
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\Calculodeareas\Calculodeareas\obj\Debug\Calculodeareas.areatrapecio.resources
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\Calculodeareas\Calculodeareas\obj\Debug\Calculodeareas.arearombo.resources
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\Calculodeareas\Calculodeareas\obj\Debug\Calculodeareas.arearectangulo.resources
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\Calculodeareas\Calculodeareas\obj\Debug\Calculodeareas.areacirculo.resources
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\Calculodeareas\Calculodeareas\obj\Debug\Calculodeareas.areapoligono.resources
